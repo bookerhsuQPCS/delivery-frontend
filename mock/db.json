@@ -1,0 +1,262 @@
+{
+  "stores": [
+    {
+      "id": 1,
+      "name": "胖老爹 美式炸雞專賣",
+      "category": "美式",
+      "rating": 4.8,
+      "deliveryFee": 30,
+      "minOrderAmount": 100,
+      "deliveryTime": "15-25 分鐘",
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80",
+      "categories": [
+        {
+          "id": 1,
+          "name": "經典炸雞",
+          "products": [
+            {
+              "id": 101,
+              "name": "無骨雞腿排 (2入)",
+              "price": 120,
+              "description": "鮮嫩多汁，外皮酥脆",
+              "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80",
+              "optionGroups": [
+                {
+                  "id": 11,
+                  "name": "調味粉",
+                  "isRequired": true,
+                  "items": [
+                    {
+                      "id": 1001,
+                      "name": "胡椒粉",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 1002,
+                      "name": "起司粉",
+                      "extraPrice": 15
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "一蘭拉麵",
+      "category": "日式",
+      "rating": 4.9,
+      "deliveryFee": 40,
+      "minOrderAmount": 200,
+      "deliveryTime": "25-35 分鐘",
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80",
+      "categories": [
+        {
+          "id": 201,
+          "name": "人氣拉麵",
+          "products": [
+            {
+              "id": 2001,
+              "name": "天然豚骨拉麵",
+              "price": 298,
+              "description": "濃醇經典豚骨湯頭，搭配特製秘傳辣醬與特選叉燒",
+              "imageUrl": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?auto=format&fit=crop&w=400&q=80",
+              "optionGroups": [
+                {
+                  "id": 21,
+                  "name": "麵條硬度",
+                  "isRequired": true,
+                  "items": [
+                    {
+                      "id": 2101,
+                      "name": "超硬",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 2102,
+                      "name": "硬",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 2103,
+                      "name": "普通",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 2104,
+                      "name": "軟",
+                      "extraPrice": 0
+                    }
+                  ]
+                },
+                {
+                  "id": 22,
+                  "name": "秘傳辣醬",
+                  "isRequired": true,
+                  "items": [
+                    {
+                      "id": 2201,
+                      "name": "不辣 (無)",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 2202,
+                      "name": "普通 (1/2倍)",
+                      "extraPrice": 0
+                    },
+                    {
+                      "id": 2203,
+                      "name": "特濃大辣 (2倍)",
+                      "extraPrice": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 202,
+          "name": "精選加點配料",
+          "products": [
+            {
+              "id": 2002,
+              "name": "半熟鹽味蛋",
+              "price": 42,
+              "description": "香濃半熟蛋黃，鹹香適中好滋味",
+              "imageUrl": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=400&q=80",
+              "optionGroups": []
+            },
+            {
+              "id": 2003,
+              "name": "加麵 (替玉)",
+              "price": 58,
+              "description": "一蘭特製生麵一份 (請於湯剩一半以上時加入)",
+              "imageUrl": "https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=400&q=80",
+              "optionGroups": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD20260826001",
+      "orderNo": "ORD20260826001",
+      "storeId": 1,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "status": "ACCEPTED",
+      "totalAmount": 150,
+      "items": []
+    },
+    {
+      "userId": 1,
+      "storeId": 1,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "note": "",
+      "paymentMethod": "JKOPAY",
+      "totalAmount": 150,
+      "items": [
+        {
+          "productId": 101,
+          "quantity": 1,
+          "selectedOptionItemIds": [
+            1001
+          ]
+        }
+      ],
+      "id": "ORD1787795711501",
+      "orderNo": "ORD1787795711501",
+      "status": "ACCEPTED"
+    },
+    {
+      "userId": 1,
+      "storeId": 2,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "note": "",
+      "paymentMethod": "LINE_PAY",
+      "totalAmount": 338,
+      "items": [
+        {
+          "productId": 2001,
+          "quantity": 1,
+          "selectedOptionItemIds": [
+            2101,
+            2201
+          ]
+        }
+      ],
+      "id": "ORD1787795744229",
+      "orderNo": "ORD1787795744229",
+      "status": "ACCEPTED"
+    },
+    {
+      "userId": 1,
+      "storeId": 2,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "note": "",
+      "paymentMethod": "CASH",
+      "totalAmount": 82,
+      "items": [
+        {
+          "productId": 2002,
+          "quantity": 1,
+          "selectedOptionItemIds": []
+        }
+      ],
+      "id": "ORD1787795774693",
+      "orderNo": "ORD1787795774693",
+      "status": "ACCEPTED"
+    },
+    {
+      "userId": 1,
+      "storeId": 1,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "note": "",
+      "paymentMethod": "LINE_PAY",
+      "totalAmount": 150,
+      "items": [
+        {
+          "productId": 101,
+          "quantity": 1,
+          "selectedOptionItemIds": [
+            1001
+          ]
+        }
+      ],
+      "id": "ORD1787807472107",
+      "orderNo": "ORD1787807472107",
+      "status": "ACCEPTED"
+    },
+    {
+      "userId": 1,
+      "storeId": 1,
+      "deliveryAddress": "新北市汐止區新台五路一段",
+      "contactPhone": "0912345678",
+      "note": "",
+      "paymentMethod": "LINE_PAY",
+      "totalAmount": 150,
+      "items": [
+        {
+          "productId": 101,
+          "quantity": 1,
+          "selectedOptionItemIds": [
+            1001
+          ]
+        }
+      ],
+      "id": "ORD1787807695817",
+      "orderNo": "ORD1787807695817",
+      "status": "ACCEPTED"
+    }
+  ]
+}
